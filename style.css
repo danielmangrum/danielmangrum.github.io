@@ -843,3 +843,19 @@ a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* Explainer videos (vertical 9:16; collapsed until opened) */
+.video-content video {
+    display: block;
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    border-radius: 6px;
+    background: #000;
+}
+
+.video-note {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+}

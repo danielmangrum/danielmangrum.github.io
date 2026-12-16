@@ -73,6 +73,11 @@ function initExpandableSections() {
 
                 // Update aria-expanded
                 this.setAttribute('aria-expanded', isExpanded);
+
+                // Pause any video inside a panel that was just closed
+                if (!isExpanded) {
+                    targetContent.querySelectorAll('video').forEach(function(v) { v.pause(); });
+                }
             }
         });
     });
